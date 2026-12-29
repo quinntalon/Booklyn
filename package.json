@@ -22,6 +22,7 @@
     "test:reminders": "node scripts/test-reminders.mjs"
   },
   "dependencies": {
+    "@vercel/blob": "^3.0.1",
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
     "date-fns-tz": "^3.2.0",
