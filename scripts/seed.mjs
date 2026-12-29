@@ -24,17 +24,17 @@ function hashPassword(password) {
 }
 
 const DEMO = {
-  ownerEmail: "owner@asterstudio.co",
+  ownerEmail: "owner@queueup.app",
   ownerName: "Elias Ward",
-  ownerPassword: "aster-demo",
+  ownerPassword: "queueup-demo",
   tenant: {
-    name: "Aster Studio",
-    slug: "aster-studio",
+    name: "QueueUp",
+    slug: "queueup",
     businessType: "barber",
     description:
       "Precision cuts, considered beard work, and hot towel rituals in the heart of SoHo. Booked in under a minute.",
     phone: "(212) 555-0148",
-    email: "hello@asterstudio.co",
+    email: "hello@queueup.app",
     addressLine: "214 Mercer Street",
     city: "New York, NY 10012",
     country: "United States",
@@ -123,7 +123,7 @@ const DEMO = {
     { days: [0], start: "10:00", end: "16:00" },
   ],
   gallery: [
-    { url: "/images/gallery-1.jpg", caption: "The studio floor at Aster" },
+    { url: "/images/gallery-1.jpg", caption: "The studio floor at QueueUp" },
     { url: "/images/gallery-3.jpg", caption: "A stylist finishing a blow dry" },
     { url: "/images/service-beard.png", caption: "A beard being shaped with a straight razor" },
   ],

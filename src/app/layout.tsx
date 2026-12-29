@@ -6,13 +6,13 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Aster Booking",
-    template: "%s · Aster Booking",
+    default: "QueueUp",
+    template: "%s · QueueUp",
   },
   description: "Appointment booking for independent studios.",
   appleWebApp: {
     capable: true,
-    title: "Aster Booking",
+    title: "QueueUp",
   },
 };
 

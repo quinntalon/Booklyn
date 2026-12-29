@@ -28,7 +28,7 @@ export function LoginForm({ next }: { next: string }) {
       <div className="flex items-center gap-3">
         <LogoMark className="size-11 rounded-[15px]" />
         <div>
-          <p className="eyebrow">Aster Booking</p>
+          <p className="eyebrow">QueueUp</p>
           <p className="text-[14px] font-medium leading-tight">For studio owners</p>
         </div>
       </div>
@@ -109,9 +109,9 @@ export function LoginForm({ next }: { next: string }) {
           <div className="mt-4 rounded-[18px] bg-panel px-4 py-3.5 text-[13px] leading-relaxed text-muted">
             <p className="eyebrow">Demo owner</p>
             <p className="mt-1.5">
-              <span className="font-medium text-ink">owner@asterstudio.co</span>
+              <span className="font-medium text-ink">owner@queueup.app</span>
               <span className="mx-1.5 text-faint">/</span>
-              <span className="font-medium text-ink">aster-demo</span>
+              <span className="font-medium text-ink">queueup-demo</span>
             </p>
           </div>
         </form>
@@ -160,7 +160,7 @@ export function LoginForm({ next }: { next: string }) {
 
       <p className="mt-auto pt-8 text-center text-[12.5px] text-muted">
         Just booking an appointment?{" "}
-        <Link href="/aster-studio" className="font-medium text-ink underline underline-offset-2">
+        <Link href="/queueup" className="font-medium text-ink underline underline-offset-2">
           Visit the demo studio
         </Link>
       </p>

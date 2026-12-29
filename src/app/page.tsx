@@ -15,7 +15,7 @@ export default async function Home() {
     <AppFrame>
       <main className="flex min-h-dvh flex-col items-center justify-center px-8 py-16 text-center">
         <LogoMark className="size-12 rounded-[16px]" />
-        <p className="eyebrow mt-6">Aster Booking</p>
+        <p className="eyebrow mt-6">QueueUp</p>
         <h1 className="mt-2 text-[30px] font-semibold leading-[1.05] tracking-[-0.04em]">
           No studio pages yet.
         </h1>

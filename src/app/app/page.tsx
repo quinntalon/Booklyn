@@ -29,7 +29,7 @@ export default async function BusinessesPage() {
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2.5">
           <LogoMark className="size-9 rounded-[12px]" />
-          <span className="eyebrow">Aster Booking</span>
+          <span className="eyebrow">QueueUp</span>
         </div>
         <ThemeToggle className="size-10 border-0" />
       </div>

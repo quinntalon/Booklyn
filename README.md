@@ -1,4 +1,4 @@
-# Aster — multi-tenant appointment booking (Phase 0 + Phase 1)
+# QueueUp — multi-tenant appointment booking (Phase 0 + Phase 1)
 
 A mobile-first, multi-tenant booking platform for appointment businesses (barbers, salons, spas, dental clinics…). Built with Next.js 16 (App Router, React 19, Tailwind 4), backed locally by a project-owned PostgreSQL 17 instance using the same schema/RLS design as Supabase. See [`PLAN.md`](./PLAN.md) for the full roadmap.
 
@@ -18,11 +18,11 @@ npm run dev                  # http://localhost:3000
 
 Open `/login` and sign in with the seeded demo owner:
 
-- Email: `owner@asterstudio.co`
-- Password: `aster-demo`
-- Demo public page: `/aster-studio`
+- Email: `owner@queueup.app`
+- Password: `queueup-demo`
+- Demo public page: `/queueup`
 
-`/` redirects to `/aster-studio`. Open DevTools device mode at ~390×844 for the phone view; the app column stays centered on wider screens.
+`/` redirects to `/queueup`. Open DevTools device mode at ~390×844 for the phone view; the app column stays centered on wider screens.
 
 ```bash
 npm run typecheck
@@ -41,7 +41,7 @@ Useful database commands: `npm run db:start`, `db:stop`, `db:status`, `db:migrat
 
 ### Public storefront (`src/app/(site)`)
 
-- **Demo tenant prototype** `/aster-studio` — Home (hero, open/closed status, service menu, team, gallery, hours), searchable Services, booking flow at `/aster-studio/book`, Confirmation `/booking/[token]`, Bookings and Profile. Phase 0 screens are still hard-wired to `src/lib/demo-data.ts` and local storage until Phase 2.
+- **Demo tenant prototype** `/queueup` — Home (hero, open/closed status, service menu, team, gallery, hours), searchable Services, booking flow at `/queueup/book`, Confirmation `/booking/[token]`, Bookings and Profile. Phase 0 screens are still hard-wired to `src/lib/demo-data.ts` and local storage until Phase 2.
 - **Published tenants** `/{slug}` — tenant layout checks the database on every request. Draft or unknown slugs return **404**. Published tenants render a branded landing page with accent color, default theme (light/dark/system), logo, cover, description and contact details.
 - **Theme switch** — `next-themes` with system default; the tenant's `default_theme` scopes light/dark tokens on its public page.
 
@@ -125,7 +125,7 @@ public/images/                   Local photography and generated service imagery
 
 ## Phase boundaries
 
-- Phase 0 prototype screens remain hard-wired to demo data for `aster-studio`; Phase 2 replaces them with DB-driven storefronts for every published tenant.
+- Phase 0 prototype screens remain hard-wired to demo data for `queueup`; Phase 2 replaces them with DB-driven storefronts for every published tenant.
 - The booking engine, live availability and emails are Phase 3; customer accounts, payment checkout UI and SMS are later phases. Payment fields (`payment_mode`, `deposit_*`, `tax_rate_bps`) are stored and shown read-only so checkout can be enabled later without a schema change.
 - Photos and the session secret are local files; a hosted deployment swaps the local Postgres for Supabase and `.data/uploads` for storage.
 

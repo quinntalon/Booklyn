@@ -145,7 +145,7 @@ export function ReminderSettings({
                 value={senderId}
                 onChange={(event) => setSenderId(event.target.value)}
                 maxLength={11}
-                placeholder="e.g. AsterStudio"
+                placeholder="e.g. QueueUp"
                 autoComplete="off"
               />
             </Field>
