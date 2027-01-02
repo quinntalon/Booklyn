@@ -148,8 +148,8 @@ async function seed() {
       ownerId = existingUser.rows[0].id;
     } else {
       const inserted = await client.query(
-        `insert into auth.users (email, encrypted_password, raw_user_meta_data)
-         values ($1, $2, $3) returning id`,
+        `insert into auth.users (id, email, encrypted_password, raw_user_meta_data)
+         values (gen_random_uuid(), $1, $2, $3) returning id`,
         [
           DEMO.ownerEmail,
           hashPassword(DEMO.ownerPassword),
